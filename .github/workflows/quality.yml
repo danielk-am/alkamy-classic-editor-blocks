@@ -1,0 +1,15 @@
+name: Plugin QA
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qa:
+    uses: danielk-am/wp-plugin-qa/.github/workflows/plugin-qa.yml@main
+    with:
+      slug: alkamy-classic-editor-blocks
+      main-file: alkamy-classic-editor-blocks.php
+      woo: false
