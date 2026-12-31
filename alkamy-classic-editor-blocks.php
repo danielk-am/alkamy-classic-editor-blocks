@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Alkamy Blocks for Classic Editor
  * Description: Edit post and page content with WordPress blocks inside the classic editing screen.
- * Version: 1.1.3
+ * Version: 1.1.4
  * Requires at least: 7.0
  * Requires PHP: 7.4
  * Author: Alkamy

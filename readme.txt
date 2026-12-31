@@ -4,7 +4,7 @@ Tags: classic editor, blocks, gutenberg
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,6 +25,9 @@ Existing classic content is preserved when you save without editing the body. Ed
 3. Use the plus button or type / to insert a block. Save using the normal post controls.
 
 == Changelog ==
+
+= 1.1.4 =
+* Confirm compatibility with WordPress 7.2 and wire automated Plugin QA checks.
 
 = 1.1.3 =
 * Add Gutenberg-style vertical dividers between the selected block’s toolbar groups.
